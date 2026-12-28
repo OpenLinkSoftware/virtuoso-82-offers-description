@@ -18,7 +18,7 @@ source: a schema:CreativeWork ;
     schema:author <http://www.openlinksw.com/#this> ;
     cc:attributionName "OpenLink Software" ;
     schema:datePublished "2026-07-10T00:00:00Z"^^xsd:dateTime ;
-    schema:dateModified "2026-07-10T00:00:00Z"^^xsd:dateTime .
+    schema:dateModified "2026-12-03T21:10:07Z"^^xsd:dateTime .
 
 # ── Licensed Product / Service ──
 
@@ -62,7 +62,7 @@ source: a schema:CreativeWork ;
     a opllic:ProductLicense, opllic:ExpiringLicense, opllic:Product, opllic:ACLOnly, opllic:SubscriptionLicense ;
     oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
     oplsof:hasDatabaseFamily oplsof:WorldWideWeb ;
-    schema:image <https://www.openlinksw.com/DAV/oplweb3/images/graph-access.jpg> ;
+    schema:image <https://www.openlinksw.com/DAV/oplweb3/images/controlled-access-to-data-assets.jpg> ;
     schema:name "License for accessing the ODS-QA SPARQL Endpoint Knowledge Graph Service" ;
     skos:prefLabel "ODS-QA SPARQL Endpoint Access" ;
     skos:altLabel "Read-only SPARQL access license for the ODS-QA SPARQL endpoint, providing access to Knowledge Graph collections, a resolver, Linked Data URI generation, and bridge to the Linked Open Data Cloud" ;
