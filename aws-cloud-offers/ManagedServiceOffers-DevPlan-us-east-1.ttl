@@ -1,0 +1,53 @@
+@prefix schema: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix powder-s: <http://www.w3.org/2007/05/powder-s#> .
+@prefix oplofr: <http://www.openlinksw.com/ontology/offers#> .
+@prefix opllic: <http://www.openlinksw.com/ontology/licenses#> .
+@prefix oplsof: <http://www.openlinksw.com/ontology/software#> .
+@prefix oplshop: <http://www.openlinksw.com/ontology/shop#> .
+@prefix gr: <http://purl.org/goodrelations/v1#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://data.openlinksw.com/oplweb/offer/Offer-ManagedService-DevPlan-us-east-1#this>
+  a schema:Offer, oplofr:SubscriptionOffer ;
+  skos:prefLabel "Virtuoso Managed Service - Developer Plan (us-east-1)"@en ;
+  schema:name "Virtuoso Managed Service - Developer Plan (us-east-1)" ;
+  schema:description "A fully-managed, single-instance Virtuoso Universal Server, hosted by OpenLink in AWS us-east-1, billed as a recurring monthly subscription through Shop/Stripe (customer_source = shop_loac). Equivalent to the AWS Marketplace Developer Plan tier." ;
+  schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
+  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-DevPlan-us-east-1.ttl> ;
+  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-DevPlan-us-east-1%23this" ;
+  schema:validFrom "2026-12-12T00:00:00Z"^^xsd:dateTime ;
+  schema:validThrough "2027-12-12T23:59:59Z"^^xsd:dateTime ;
+  schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceDevPlanUsEast1PriceSpecification#this> ;
+  schema:itemOffered <http://data.openlinksw.com/oplweb/license/ManagedServiceLicense-DevPlan-us-east-1#this> ;
+  oplofr:isMemberOf <http://data.openlinksw.com/oplweb/OfferGroupManagedService#this> ;
+  oplofr:offerNumber "KG-MANAGED-SERVICE-DEVPLAN-USEAST1" ;
+  schema:businessFunction gr:Sell ;
+  skos:related [ <http://www.openlinksw.com/ontology/products#hasFamily> <http://data.openlinksw.com/oplweb/product_family/virtuoso#this> ] .
+
+<http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceDevPlanUsEast1PriceSpecification#this>
+  a schema:UnitPriceSpecification, oplofr:RetailUnitPriceSpecification ;
+  schema:name "Virtuoso Managed Service - Developer Plan (us-east-1)" ;
+  schema:priceCurrency "USD"^^xsd:string ;
+  schema:validFrom "2026-12-12T00:00:00Z"^^xsd:dateTime ;
+  schema:validThrough "2027-12-12T23:59:59Z"^^xsd:dateTime ;
+  schema:price "99.00"^^xsd:decimal ;
+  oplofr:intervalCount 1 ;
+  oplofr:interval "month" ;
+  schema:unitCode "C62" .
+
+<http://data.openlinksw.com/oplweb/license/ManagedServiceLicense-DevPlan-us-east-1#this>
+  a schema:Product, opllic:ProductLicense, opllic:SubscriptionLicense, opllic:ManagedServiceLicense ;
+  skos:prefLabel "Virtuoso Managed Service License - Developer Plan (us-east-1)"@en ;
+  skos:altLabel "Managed Service License" ;
+  schema:name "License for Virtuoso Managed Service - Developer Plan (us-east-1)" ;
+  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Developer Plan tier) hosted by OpenLink in AWS region us-east-1, for as long as the recurring subscription remains active." ;
+  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-DevPlan-us-east-1.ttl> ;
+  oplsof:hasDatabaseFamily oplsof:Virtuoso ;
+  oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
+  opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
+  opllic:hasDuration <http://data.openlinksw.com/oplweb/license/License-Duration#ongoing-subscription> ;
+  opllic:partOf <http://data.openlinksw.com/oplweb/offer/Offer-ManagedService-DevPlan-us-east-1#this> ;
+  oplshop:managedServicePlanTier "DevPlan"^^xsd:string ;
+  oplshop:awsRegion "us-east-1"^^xsd:string ;
+  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
