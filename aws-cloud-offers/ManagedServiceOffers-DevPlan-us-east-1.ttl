@@ -50,4 +50,4 @@
   opllic:partOf <http://data.openlinksw.com/oplweb/offer/Offer-ManagedService-DevPlan-us-east-1#this> ;
   oplshop:managedServicePlanTier "DevPlan"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-devplan-logo.png> .

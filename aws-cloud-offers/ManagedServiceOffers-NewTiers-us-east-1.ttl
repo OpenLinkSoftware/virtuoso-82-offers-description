@@ -52,7 +52,7 @@
   oplshop:managedServicePlanTier "StarterPlan"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
   skos:altLabel "Managed Service License" ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-starterplan-logo.png> .
 
 # ==================== Single Server - Professional Plan ====================
 
@@ -98,7 +98,7 @@
   oplshop:managedServicePlanTier "ProfessionalPlan"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
   skos:altLabel "Managed Service License" ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-professionalplan-logo.png> .
 
 # ==================== Single Server - Startup (Small Business) Plan ====================
 # Public display name "Startup (Small Business)"; internal tier key / Marketplace API id stays "BizPlan"
@@ -146,7 +146,7 @@
   oplshop:managedServicePlanTier "BizPlan"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
   skos:altLabel "Managed Service License" ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-bizplan-logo.png> .
 
 # ==================== RDF Cluster - Cluster Starter ====================
 
@@ -192,7 +192,7 @@
   oplshop:managedServicePlanTier "ClusStart"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
   skos:altLabel "Managed Service License" ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-clusstart-logo.png> .
 
 # ==================== RDF Cluster - Cluster Professional ====================
 
@@ -238,7 +238,7 @@
   oplshop:managedServicePlanTier "ClusPro"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
   skos:altLabel "Managed Service License" ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-cluspro-logo.png> .
 
 # ==================== RDF Cluster - Cluster Business ====================
 
@@ -284,4 +284,4 @@
   oplshop:managedServicePlanTier "ClusBiz"^^xsd:string ;
   oplshop:awsRegion "us-east-1"^^xsd:string ;
   skos:altLabel "Managed Service License" ;
-  schema:image <https://hfw.openlinksw.com/skin/bootstrap-2022/images/managed-service-offer-logo.png> .
+  schema:image <https://virtuoso.openlinksw.com/images/managed-service-clusbiz-logo.png> .
