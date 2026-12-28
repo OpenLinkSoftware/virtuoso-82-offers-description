@@ -16,8 +16,8 @@
   schema:name "Virtuoso Managed Service - Starter Plan (us-east-1)" ;
   schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 4 GB RAM / 50 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Starter tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
-  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-StarterPlan-us-east-1%23this" ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-StarterPlan-us-east-1%23this" ;
   schema:validFrom "2026-12-15T00:00:00Z"^^xsd:dateTime ;
   schema:validThrough "2027-12-15T23:59:59Z"^^xsd:dateTime ;
   schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceStarterPlanUsEast1PriceSpecification#this> ;
@@ -43,7 +43,7 @@
   skos:prefLabel "Virtuoso Managed Service License - Starter Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - Starter Plan (us-east-1)" ;
   schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Starter Plan tier: 2 vCPU / 4 GB RAM / 50 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
   opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
@@ -62,8 +62,8 @@
   schema:name "Virtuoso Managed Service - Professional Plan (us-east-1)" ;
   schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 8 GB RAM / 100 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Professional tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
-  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-ProfessionalPlan-us-east-1%23this" ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-ProfessionalPlan-us-east-1%23this" ;
   schema:validFrom "2026-12-15T00:00:00Z"^^xsd:dateTime ;
   schema:validThrough "2027-12-15T23:59:59Z"^^xsd:dateTime ;
   schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceProfessionalPlanUsEast1PriceSpecification#this> ;
@@ -89,7 +89,7 @@
   skos:prefLabel "Virtuoso Managed Service License - Professional Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - Professional Plan (us-east-1)" ;
   schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Professional Plan tier: 2 vCPU / 8 GB RAM / 100 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
   opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
@@ -110,8 +110,8 @@
   schema:name "Virtuoso Managed Service - Startup (Small Business) Plan (us-east-1)" ;
   schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 16 GB RAM / 250 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Business tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
-  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-BizPlan-us-east-1%23this" ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-BizPlan-us-east-1%23this" ;
   schema:validFrom "2026-12-15T00:00:00Z"^^xsd:dateTime ;
   schema:validThrough "2027-12-15T23:59:59Z"^^xsd:dateTime ;
   schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceBizPlanUsEast1PriceSpecification#this> ;
@@ -137,7 +137,7 @@
   skos:prefLabel "Virtuoso Managed Service License - Startup (Small Business) Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - Startup (Small Business) Plan (us-east-1)" ;
   schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Startup / Small Business Plan tier: 2 vCPU / 16 GB RAM / 250 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
   opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
@@ -156,8 +156,8 @@
   schema:name "Virtuoso Managed Service - RDF Cluster Starter Plan (us-east-1)" ;
   schema:description "A fully-managed Virtuoso RDF Cluster (1 publisher + 2 subscribers, 2 vCPU / 8 GB RAM per node, 6 vCPU / 24 GB total), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Cluster Starter (ClusStart) tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso RDF Cluster via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
-  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedServiceCluster-ClusStart-us-east-1%23this" ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedServiceCluster-ClusStart-us-east-1%23this" ;
   schema:validFrom "2026-12-15T00:00:00Z"^^xsd:dateTime ;
   schema:validThrough "2027-12-15T23:59:59Z"^^xsd:dateTime ;
   schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceClusStartUsEast1PriceSpecification#this> ;
@@ -183,7 +183,7 @@
   skos:prefLabel "Virtuoso Managed Service License - RDF Cluster Starter Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - RDF Cluster Starter Plan (us-east-1)" ;
   schema:description "Grants a running, fully-managed Virtuoso RDF Cluster (Cluster Starter tier: 1 publisher + 2 subscribers, 2 vCPU / 8 GB RAM per node, 6 vCPU / 24 GB total) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
   opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
@@ -202,8 +202,8 @@
   schema:name "Virtuoso Managed Service - RDF Cluster Professional Plan (us-east-1)" ;
   schema:description "A fully-managed Virtuoso RDF Cluster (1 publisher + 3 subscribers, 4 vCPU / 16 GB RAM per node, 16 vCPU / 64 GB total), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Cluster Professional (ClusPro) tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso RDF Cluster via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
-  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedServiceCluster-ClusPro-us-east-1%23this" ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedServiceCluster-ClusPro-us-east-1%23this" ;
   schema:validFrom "2026-12-15T00:00:00Z"^^xsd:dateTime ;
   schema:validThrough "2027-12-15T23:59:59Z"^^xsd:dateTime ;
   schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceClusProUsEast1PriceSpecification#this> ;
@@ -229,7 +229,7 @@
   skos:prefLabel "Virtuoso Managed Service License - RDF Cluster Professional Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - RDF Cluster Professional Plan (us-east-1)" ;
   schema:description "Grants a running, fully-managed Virtuoso RDF Cluster (Cluster Professional tier: 1 publisher + 3 subscribers, 4 vCPU / 16 GB RAM per node, 16 vCPU / 64 GB total) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
   opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
@@ -248,8 +248,8 @@
   schema:name "Virtuoso Managed Service - RDF Cluster Business Plan (us-east-1)" ;
   schema:description "A fully-managed Virtuoso RDF Cluster (1 publisher + 5 subscribers, 8 vCPU / 32 GB RAM per node, 48 vCPU / 192 GB total), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Cluster Business (ClusBiz) tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso RDF Cluster via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
-  schema:potentialAction "https://hfw.openlinksw.com/shop/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedServiceCluster-ClusBiz-us-east-1%23this" ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedServiceCluster-ClusBiz-us-east-1%23this" ;
   schema:validFrom "2026-12-15T00:00:00Z"^^xsd:dateTime ;
   schema:validThrough "2027-12-15T23:59:59Z"^^xsd:dateTime ;
   schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/ManagedServiceClusBizUsEast1PriceSpecification#this> ;
@@ -275,7 +275,7 @@
   skos:prefLabel "Virtuoso Managed Service License - RDF Cluster Business Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - RDF Cluster Business Plan (us-east-1)" ;
   schema:description "Grants a running, fully-managed Virtuoso RDF Cluster (Cluster Business tier: 1 publisher + 5 subscribers, 8 vCPU / 32 GB RAM per node, 48 vCPU / 192 GB total) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
-  powder-s:describedby <https://hfw.openlinksw.com/DAV/home/dba/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
+  powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
   opllic:productLicenseOf <http://data.openlinksw.com/oplweb/VirtuosoManagedService#this> ;
