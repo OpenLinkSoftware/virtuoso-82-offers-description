@@ -14,7 +14,7 @@
   a schema:Offer, oplofr:SubscriptionOffer ;
   skos:prefLabel "Virtuoso Managed Service - Starter Plan (us-east-1)"@en ;
   schema:name "Virtuoso Managed Service - Starter Plan (us-east-1)" ;
-  schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 4 GB RAM / 50 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Starter tier." ;
+  schema:description "A fully-managed, single-instance Virtuoso Universal Server (1 vCPU / 2 GB RAM / 50 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Starter tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-StarterPlan-us-east-1%23this" ;
@@ -42,7 +42,7 @@
   a schema:Product, opllic:ProductLicense, opllic:SubscriptionLicense, opllic:ManagedServiceLicense ;
   skos:prefLabel "Virtuoso Managed Service License - Starter Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - Starter Plan (us-east-1)" ;
-  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Starter Plan tier: 2 vCPU / 4 GB RAM / 50 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
+  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Starter Plan tier: 1 vCPU / 2 GB RAM / 50 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
@@ -60,7 +60,7 @@
   a schema:Offer, oplofr:SubscriptionOffer ;
   skos:prefLabel "Virtuoso Managed Service - Professional Plan (us-east-1)"@en ;
   schema:name "Virtuoso Managed Service - Professional Plan (us-east-1)" ;
-  schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 8 GB RAM / 100 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Professional tier." ;
+  schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 4 GB RAM / 100 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Professional tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-ProfessionalPlan-us-east-1%23this" ;
@@ -88,7 +88,7 @@
   a schema:Product, opllic:ProductLicense, opllic:SubscriptionLicense, opllic:ManagedServiceLicense ;
   skos:prefLabel "Virtuoso Managed Service License - Professional Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - Professional Plan (us-east-1)" ;
-  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Professional Plan tier: 2 vCPU / 8 GB RAM / 100 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
+  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Professional Plan tier: 2 vCPU / 4 GB RAM / 100 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
@@ -108,7 +108,7 @@
   a schema:Offer, oplofr:SubscriptionOffer ;
   skos:prefLabel "Virtuoso Managed Service - Startup (Small Business) Plan (us-east-1)"@en ;
   schema:name "Virtuoso Managed Service - Startup (Small Business) Plan (us-east-1)" ;
-  schema:description "A fully-managed, single-instance Virtuoso Universal Server (2 vCPU / 16 GB RAM / 250 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Business tier." ;
+  schema:description "A fully-managed, single-instance Virtuoso Universal Server (4 vCPU / 8 GB RAM / 250 GB storage), hosted by OpenLink in AWS us-east-1, sold as a prepaid 1-year term. Equivalent to the AWS Marketplace Business tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-BizPlan-us-east-1%23this" ;
@@ -136,7 +136,7 @@
   a schema:Product, opllic:ProductLicense, opllic:SubscriptionLicense, opllic:ManagedServiceLicense ;
   skos:prefLabel "Virtuoso Managed Service License - Startup (Small Business) Plan (us-east-1)"@en ;
   schema:name "License for Virtuoso Managed Service - Startup (Small Business) Plan (us-east-1)" ;
-  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Startup / Small Business Plan tier: 2 vCPU / 16 GB RAM / 250 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
+  schema:description "Grants a running, fully-managed Virtuoso Universal Server instance (Startup / Small Business Plan tier: 4 vCPU / 8 GB RAM / 250 GB storage) hosted by OpenLink in AWS region us-east-1, for the 1-year prepaid term." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-NewTiers-us-east-1.ttl> ;
   oplsof:hasDatabaseFamily oplsof:Virtuoso ;
   oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
