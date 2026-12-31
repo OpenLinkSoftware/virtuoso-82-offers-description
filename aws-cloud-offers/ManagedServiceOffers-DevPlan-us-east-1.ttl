@@ -12,7 +12,7 @@
   a schema:Offer, oplofr:SubscriptionOffer ;
   skos:prefLabel "Virtuoso Managed Service - Developer Plan (us-east-1)"@en ;
   schema:name "Virtuoso Managed Service - Developer Plan (us-east-1)" ;
-  schema:description "A fully-managed, single-instance Virtuoso Universal Server, hosted by OpenLink in AWS us-east-1, billed as a recurring monthly subscription through Shop/Stripe (customer_source = shop_loac). Equivalent to the AWS Marketplace Developer Plan tier." ;
+  schema:description "A fully-managed, single-instance Virtuoso Universal Server, hosted by OpenLink in AWS us-east-1, billed monthly as a subscription that renews until cancelled. Equivalent to the AWS Marketplace Developer Plan tier." ;
   schema:comment "Purchasing this offer commissions a running Virtuoso instance via the AWS Managed Service commissioning adapter (Phase 7). No manual provisioning required -- the buyer receives Conductor/SPARQL endpoint URLs and a portal claim link after purchase." ;
   powder-s:describedby <https://virtuoso.openlinksw.com/data/turtle/virtuoso8/2026/ManagedServiceOffers-DevPlan-us-east-1.ttl> ;
   schema:potentialAction "https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-ManagedService-DevPlan-us-east-1%23this" ;
